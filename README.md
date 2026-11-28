@@ -47,7 +47,7 @@ Some actions need a connection, such as signing in, publishing, importing a CSV 
 
 1. Open the [latest release](https://github.com/stamp-show/desktop-releases/releases/latest) and download the file ending in `-setup.exe` from **Assets**.
 2. Run it. It installs for your user only: **no administrator rights needed**.
-3. Open the app from the Start menu (on Windows it is listed as **Stamp.Show Desktop**) and sign in with your Stamp.Show account. Your browser opens to confirm; then come back to the app.
+3. Open **Stamp.Show Organizer** from the Start menu and sign in with your Stamp.Show account. Your browser opens to confirm; then come back to the app.
 
 The installer includes what the app needs to display its screens (Microsoft WebView2), and downloads it only if it is missing.
 
